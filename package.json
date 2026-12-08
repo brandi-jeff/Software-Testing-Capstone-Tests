@@ -1,0 +1,23 @@
+{
+  "name": "honey-crumb-tests",
+  "version": "1.0.0",
+  "description": "Automating testing for buggy site",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brandi-jeff/Honey-Crumb-Tests.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/brandi-jeff/Honey-Crumb-Tests/issues"
+  },
+  "homepage": "https://github.com/brandi-jeff/Honey-Crumb-Tests#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
