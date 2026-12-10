@@ -10,7 +10,7 @@ const navLinks = [
 
 for (const link of navLinks) {
     test(`${link.name} link works from homepg`, async ({ page }) => {
-        await page.goto('https://brandi-jeff.github.io/Software-Testing-Capstone-Clean/');
+        await page.goto('https://brandi-jeff.github.io/Software-Testing-Capstone-Defects/');
         await page.getByRole('banner').getByRole('link', { exact: true, name: link.name }).click();
         await expect(page).toHaveURL(link.url);
         await expect(page).toHaveTitle(link.title);
