@@ -6,7 +6,7 @@ const pgLinks = [
         { name: 'Home', url: /index/, title: /^Honey/ },
         { name: 'Menu', url: /menu/, title: /Menu/ },
         { name: 'Order', url: /order/, title: /Order/ },
-        { name: 'About', url: /about/, title: /About/, knownBug: true }, // Known bug: #1
+        { name: 'About', url: /about/, title: /About/, knownBug: true }, // Known bug: #4
         { name: 'Contact', url: /contact/, title: /Contact/ }
     ] 
 },
